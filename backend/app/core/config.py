@@ -1,5 +1,6 @@
 """Application settings loaded from environment variables."""
 
+import os
 from functools import lru_cache
 from pathlib import Path
 
@@ -8,7 +9,12 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 ROOT_DIR = Path(__file__).resolve().parents[3]
 PERSONAS_DIR = ROOT_DIR / "personas"
 PROMPTS_DIR = ROOT_DIR / "prompts"
-DATA_DIR = ROOT_DIR / "backend" / "data"
+
+# On serverless platforms (e.g. Vercel) the project filesystem is read-only and
+# only /tmp is writable, so keep anything written at runtime (the SQLite db)
+# there. Locally we keep the data alongside the backend as before.
+IS_SERVERLESS = bool(os.environ.get("VERCEL") or os.environ.get("AWS_LAMBDA_FUNCTION_NAME"))
+DATA_DIR = Path("/tmp/sales-roleplay-data") if IS_SERVERLESS else ROOT_DIR / "backend" / "data"
 
 SUPPORTED_LLM_PROVIDERS = (
     "mock",
@@ -84,7 +90,11 @@ class Settings(BaseSettings):
 
 @lru_cache
 def get_settings() -> Settings:
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    # Defensive: never let a read-only filesystem crash app import.
+    try:
+        DATA_DIR.mkdir(parents=True, exist_ok=True)
+    except OSError:
+        pass
     return Settings()
 
 

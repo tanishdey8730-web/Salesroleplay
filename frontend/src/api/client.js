@@ -1,5 +1,8 @@
 import axios from 'axios'
 
+// Same-origin '/api' by default: in production Vercel routes it to the FastAPI
+// serverless function; in dev, Vite proxies it to the local backend (see
+// vite.config.js). Override with VITE_API_URL to point at a remote backend.
 const api = axios.create({
   baseURL: import.meta.env.VITE_API_URL || '/api',
   timeout: 45000,

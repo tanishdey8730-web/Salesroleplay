@@ -1,0 +1,10 @@
+# Keep the deployment upload small and under the serverless size limit.
+backend/.venv
+backend/data
+backend/tests
+backend/.pytest_cache
+**/__pycache__
+*.db
+frontend/node_modules
+frontend/dist
+.env
