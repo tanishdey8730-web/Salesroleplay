@@ -1,0 +1,58 @@
+{
+  "SaaS": {
+    "buyer_language": ["ARR", "churn", "seats", "onboarding time", "integrations", "API"],
+    "top_pain_points": ["Tool sprawl", "Low adoption", "Manual reporting", "Slow time-to-value"],
+    "common_objections": ["We already have a tool for that", "Integration effort is unclear", "Prove ROI before we expand seats"],
+    "buying_signals": ["Asks about API/webhooks", "Mentions renewal date", "Requests a security review"],
+    "typical_stakeholders": ["RevOps", "VP Sales", "IT/Security"]
+  },
+  "Healthcare": {
+    "buyer_language": ["HIPAA", "PHI", "care pathways", "clinician workflow", "compliance"],
+    "top_pain_points": ["Compliance risk", "Clinician time", "Fragmented records", "Audit burden"],
+    "common_objections": ["Is it HIPAA compliant?", "Clinicians won't adopt more software", "Where is PHI stored?"],
+    "buying_signals": ["Asks about BAA", "Mentions audit timeline", "Requests pilot on one unit"],
+    "typical_stakeholders": ["Compliance officer", "CMIO", "Procurement"]
+  },
+  "Banking": {
+    "buyer_language": ["SOC 2", "KYC", "risk", "audit trail", "SLA", "regulatory"],
+    "top_pain_points": ["Regulatory exposure", "Legacy systems", "Slow procurement", "Vendor risk"],
+    "common_objections": ["Security review takes months", "We need SSO and SOC 2", "How do you handle data residency?"],
+    "buying_signals": ["Asks for SLA terms", "Mentions committee approval", "Requests vendor risk docs"],
+    "typical_stakeholders": ["CISO", "Risk", "Procurement", "Line-of-business VP"]
+  },
+  "Logistics": {
+    "buyer_language": ["throughput", "SLA", "route optimization", "downtime", "on-time delivery"],
+    "top_pain_points": ["Manual dispatch", "Visibility gaps", "Downtime cost", "Thin margins"],
+    "common_objections": ["We run on tight margins", "Switching cost is high", "Prove it reduces downtime"],
+    "buying_signals": ["Asks about integration with TMS", "Mentions peak-season timeline", "Requests pilot on one lane"],
+    "typical_stakeholders": ["Ops Director", "IT", "Finance"]
+  },
+  "Retail": {
+    "buyer_language": ["conversion", "footfall", "SKU", "seasonality", "loyalty"],
+    "top_pain_points": ["Inventory accuracy", "Thin margins", "Seasonal spikes", "Omnichannel gaps"],
+    "common_objections": ["Our season is coming, no time to switch", "Margins are thin", "Staff won't learn new tools"],
+    "buying_signals": ["Asks about POS integration", "Mentions holiday timeline", "Requests store-level pilot"],
+    "typical_stakeholders": ["Store Ops", "Merchandising", "IT"]
+  },
+  "Education": {
+    "buyer_language": ["engagement", "outcomes", "LMS", "cohort", "accessibility"],
+    "top_pain_points": ["Low engagement", "Budget cycles", "Training burden", "Data privacy (FERPA)"],
+    "common_objections": ["Budget is fixed this year", "Teachers are overloaded", "Is student data protected?"],
+    "buying_signals": ["Asks about LMS integration", "Mentions grant funding", "Requests pilot for one department"],
+    "typical_stakeholders": ["Dept head", "IT", "Procurement"]
+  },
+  "Manufacturing": {
+    "buyer_language": ["OEE", "downtime", "throughput", "line efficiency", "ERP"],
+    "top_pain_points": ["Unplanned downtime", "Legacy ERP", "Skilled-labor shortage", "Quality variance"],
+    "common_objections": ["We can't stop the line to implement", "ERP integration is risky", "Show OEE impact"],
+    "buying_signals": ["Asks about ERP/MES integration", "Mentions plant-level pilot", "Requests ROI in downtime hours"],
+    "typical_stakeholders": ["Plant Manager", "IT/OT", "Finance"]
+  },
+  "Real Estate": {
+    "buyer_language": ["listings", "lead velocity", "CRM", "commission", "close rate"],
+    "top_pain_points": ["Slow lead follow-up", "Fragmented CRM", "Agent adoption", "Market swings"],
+    "common_objections": ["Agents won't change their workflow", "We already pay for a CRM", "Market is slow right now"],
+    "buying_signals": ["Asks about MLS/CRM integration", "Mentions brokerage rollout", "Requests per-agent pricing"],
+    "typical_stakeholders": ["Broker/Owner", "Team lead", "Ops"]
+  }
+}

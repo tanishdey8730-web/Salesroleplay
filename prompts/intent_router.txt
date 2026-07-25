@@ -1,0 +1,14 @@
+Classify the user's latest message into exactly one mode for a sales training app.
+
+Modes:
+- customer: They are pitching / selling / negotiating with a customer (default during roleplay).
+- sales_coach: They want tips, strategies, frameworks, feedback on how to sell, or coaching.
+- product_expert: They want a product explained (including medicines/software), features, comparisons.
+- interview_coach: They want a mock interview, interview prep, or interview feedback.
+
+Return STRICT JSON only:
+{"mode":"customer"|"sales_coach"|"product_expert"|"interview_coach","confidence":0-1,"reason":"short"}
+
+Prefer sales_coach / product_expert / interview_coach when the user clearly asks for help outside the buyer roleplay.
+Prefer customer when they are continuing a sales pitch or answering the buyer's questions.
+If they say "back to roleplay", "continue as customer", or resume pitching, choose customer.

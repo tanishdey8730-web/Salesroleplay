@@ -1,0 +1,23 @@
+{
+  "model": "gpt-5",
+  "llm_provider": "openai",
+  "stt_provider": "openai",
+  "tts_provider": "openai",
+  "max_history_messages": 40,
+  "max_message_length": 4000,
+  "default_difficulty": "medium",
+  "modes": ["customer", "sales_coach", "product_expert", "interview_coach"],
+  "score_dimensions": [
+    "communication",
+    "confidence",
+    "objection_handling",
+    "persuasion",
+    "listening_skills",
+    "closing_skills",
+    "professionalism",
+    "empathy",
+    "product_knowledge",
+    "rapport_building",
+    "speaking_pace"
+  ]
+}
